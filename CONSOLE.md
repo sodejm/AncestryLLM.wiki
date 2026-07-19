@@ -1,7 +1,7 @@
 # Console guide
 
 Run `ancestry` with no arguments for the interactive console. It shares the
-one-shot parser and dispatcher in [the CLI reference](CLI.md), so an action such
+one-shot parser and dispatcher in [the CLI reference](CLI), so an action such
 as `gedcom --help` has the same syntax and errors as `ancestry gedcom --help`.
 
 Start by listing modules and entering a context:

@@ -6,7 +6,7 @@ parser help for the installed version. Use `--config PATH` to select a
 non-secret `config.toml`, and `--json` when a script needs serializable output.
 
 Run `ancestry` with no arguments to open the interactive console; see
-[the console guide](CONSOLE.md). The console and one-shot commands use the same
+[the console guide](CONSOLE). The console and one-shot commands use the same
 dispatcher, so command syntax and coded errors are the same.
 
 ## Command families
@@ -65,7 +65,7 @@ report, GEDCOM version, duplicate-similarity threshold, and provider options.
 `gedcom subtree INPUT --output OUTPUT --root-person NAME` accepts connected,
 ancestor, or descendant scope and an optional generation limit. `gedcom quality`
 requires an input, output, and root person. See
-[GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY.md) for
+[GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY) for
 preservation and interoperability rules.
 
 `gedcom sync update` and `gedcom sync rebase` pass their remaining options to
@@ -102,7 +102,7 @@ Before data may leave the device, create narrowly scoped consent with
 --data-class CLASS --model MODEL`; each of the latter four options can be
 repeated. Set `--max-cost-usd` and `--retain-payloads` only when intentionally
 approved. `providers revoke NAME` withdraws a consent profile. Details of the
-provider boundary are in [the provider guide](PROVIDERS.md).
+provider boundary are in [the provider guide](PROVIDERS).
 
 ## Offline and privacy guarantees
 

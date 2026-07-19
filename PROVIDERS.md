@@ -3,7 +3,7 @@
 Adapters are available for `none`, Ollama, OpenAI, Anthropic, Gemini, and
 OpenRouter. Install only needed extras, for example `pip install '.[anthropic]'`.
 The canonical commands for secrets, profiles, consent, and revocation are in
-[the CLI reference](CLI.md#providers-and-secrets).
+[the CLI reference](CLI#providers-and-secrets).
 
 Remote endpoints must use HTTPS. Ollama may use HTTP only on a loopback address.
 Models, modules, purposes, data classes, cost limits, token limits, timeouts, and
