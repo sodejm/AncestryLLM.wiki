@@ -19,4 +19,6 @@ Wiki UI.
 Use the sidebar to navigate the complete published documentation set.
 
 Maintainers can reproduce the deterministic publishing step locally with the
-[wiki synchronization guide](WIKI_SYNC).
+[wiki synchronization guide](WIKI_SYNC). The
+[Wiki operations and recovery runbook](WIKI_OPERATIONS) covers dispatch,
+verification, troubleshooting, rollback, and reinitialization.
