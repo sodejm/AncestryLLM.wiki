@@ -11,6 +11,5 @@
 - [Local LLM benchmarks](LOCAL_LLM_BENCHMARKS)
 - [Wiki synchronization](WIKI_SYNC)
 - [Wiki operations and recovery](WIKI_OPERATIONS)
-- [Temporary Wiki sync E2E probe](WIKI_SYNC_E2E_PROBE)
 - [Security response checklist](SECURITY_RESPONSE)
 - [Data-flow threat model and control matrix](THREAT_MODEL)
