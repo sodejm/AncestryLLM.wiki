@@ -9,6 +9,7 @@
 - [Privacy and consent](PRIVACY_AND_CONSENT)
 - [Provider guide](PROVIDERS)
 - [Local LLM benchmarks](LOCAL_LLM_BENCHMARKS)
+- [Local-first retrieval evaluation](LOCAL_RETRIEVAL_EVALUATION)
 - [Wiki synchronization](WIKI_SYNC)
 - [Wiki operations and recovery](WIKI_OPERATIONS)
 - [Security response checklist](SECURITY_RESPONSE)
