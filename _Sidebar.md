@@ -13,4 +13,5 @@
 - [Wiki synchronization](WIKI_SYNC)
 - [Wiki operations and recovery](WIKI_OPERATIONS)
 - [Security response checklist](SECURITY_RESPONSE)
+- [Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop)
 - [Data-flow threat model and control matrix](THREAT_MODEL)
