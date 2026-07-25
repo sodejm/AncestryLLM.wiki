@@ -1,7 +1,10 @@
 ## AncestryLLM documentation
 
 - [Home](Home)
-- [Console and CLI guide](CONSOLE)
+- [CLI reference](CLI)
+- [Interactive console guide](CONSOLE)
+- [Versioning and compatibility](VERSIONING)
+- [Release runbook](RELEASING)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
 - [First-run storage diagnostics](SETUP_DIAGNOSTICS)
 - [GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY)
