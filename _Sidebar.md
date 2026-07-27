@@ -3,6 +3,7 @@
 - [Home](Home)
 - [CLI reference](CLI)
 - [Interactive console guide](CONSOLE)
+- [Bounded file ingress](FILE_INGRESS)
 - [Versioning and compatibility](VERSIONING)
 - [Release runbook](RELEASING)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
