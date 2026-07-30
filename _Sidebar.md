@@ -3,6 +3,7 @@
 - [Home](Home)
 - [CLI reference](CLI)
 - [Interactive console guide](CONSOLE)
+- [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Bounded file ingress](FILE_INGRESS)
 - [Versioning and compatibility](VERSIONING)
 - [Release runbook](RELEASING)
