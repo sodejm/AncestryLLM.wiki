@@ -6,6 +6,7 @@
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Bounded file ingress](FILE_INGRESS)
 - [Versioning and compatibility](VERSIONING)
+- [Continuous integration](CI)
 - [Release runbook](RELEASING)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
 - [First-run storage diagnostics](SETUP_DIAGNOSTICS)
