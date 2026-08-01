@@ -4,12 +4,18 @@ AncestryLLM is a local-first command-line tool for genealogy research. It
 combines deterministic RootsMagic and GEDCOM workflows with optional,
 explicitly selected LLM providers.
 
+The canonical source is this `docs/` directory. It is published to the
+[AncestryLLM documentation site](https://sodejm.github.io/AncestryLLM/) and the
+[GitHub Wiki](https://github.com/sodejm/AncestryLLM/wiki); the Wiki remains
+available, but neither published view is an independent documentation source.
+
 Start with the [CLI reference](CLI) for one-shot commands or the
 [interactive console guide](CONSOLE). In 0.4.0 these are the only
 implemented product surfaces: both use the same command specification,
-transport-neutral executor, application DTOs, and genealogy services. FastAPI
-and Electron remain unshipped later-roadmap adapters and must reuse that service
-surface rather than define another command or domain layer. The pages below
+transport-neutral executor, application DTOs, and genealogy services. The
+unshipped 0.5.0 work includes a control-only FastAPI sidecar and Electron
+supervisor; later domain adapters must reuse that service surface rather than
+define another command or domain layer. The pages below
 cover versioning, privacy controls, providers, GEDCOM interoperability,
 backups, release operations, and security practices.
 
@@ -21,9 +27,10 @@ budgets, race detection, output alias rejection, and transactional publication.
 
 Documentation links use relative Markdown filenames (for example,
 `[Console guide](CONSOLE.md)`). This keeps links valid from this `docs/`
-directory in the repository. During synchronization, local `.md` targets are
-published as extensionless GitHub Wiki page links so navigation remains in the
-Wiki UI.
+directory in the repository. The Pages build rewrites local links only in its
+generated staging directory, from `.md` targets to site paths. Wiki
+synchronization rewrites the same local targets to extensionless Wiki page
+links. The canonical source remains unchanged.
 
 Use the sidebar to navigate the complete published documentation set.
 
@@ -31,7 +38,8 @@ The accepted later-roadmap local desktop direction, process boundaries, MVP
 scope, and secure development gates are defined in the
 [Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop). Its
 OWASP Top 10:2025 and NIST SP 800-218 control evidence is maintained in the
-[threat model](THREAT_MODEL).
+[threat model](THREAT_MODEL), and the implemented control lifecycle is in
+[Packaged desktop sidecar](DESKTOP_SIDECAR).
 
 Maintainers can reproduce the deterministic publishing step locally with the
 [wiki synchronization guide](WIKI_SYNC). The

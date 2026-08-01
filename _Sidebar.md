@@ -1,5 +1,7 @@
 ## AncestryLLM documentation
 
+- [Documentation site](https://sodejm.github.io/AncestryLLM/)
+- [GitHub Wiki](https://github.com/sodejm/AncestryLLM/wiki)
 - [Home](Home)
 - [CLI reference](CLI)
 - [Interactive console guide](CONSOLE)
@@ -20,4 +22,5 @@
 - [Wiki operations and recovery](WIKI_OPERATIONS)
 - [Security response checklist](SECURITY_RESPONSE)
 - [Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop)
+- [Packaged desktop sidecar](DESKTOP_SIDECAR)
 - [Data-flow threat model and control matrix](THREAT_MODEL)
