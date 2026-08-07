@@ -9,26 +9,69 @@ The canonical source is this `docs/` directory. It is published to the
 [GitHub Wiki](https://github.com/sodejm/AncestryLLM/wiki); the Wiki remains
 available, but neither published view is an independent documentation source.
 
-Start with the [CLI reference](CLI) for one-shot commands or the
-[interactive console guide](CONSOLE). In 0.4.0 these are the only
-implemented product surfaces: both use the same command specification,
-transport-neutral executor, application DTOs, and genealogy services. The
-0.5.0 scope adds a bounded, offline Electron shell with Home, Diagnostics, a
-sanitized capability summary, and local visual Settings only. It uses a
-private control-only sidecar and has no genealogy, files, jobs, chat,
-providers, cloud accounts, or updater surface. The
-[desktop shell guide](DESKTOP_SHELL) defines its supported targets, manual
-installer model, pre-1.0 unsigned/self-signed policy, and sanitized recovery
-contract. The [desktop verification guide](DESKTOP_VERIFICATION) defines the
-exact-head hosted matrix, machine-readable evidence, and external release
-blockers. Later domain adapters must reuse the existing service surface rather
-than define another command or domain layer. The pages below cover versioning,
-privacy controls, providers, GEDCOM interoperability, backups, release
-operations, and security practices.
+## Implemented surfaces
+
+The CLI and interactive REPL are the two implemented product surfaces.
+Both use the same command specification, transport-neutral executor, application
+DTOs, and genealogy services.
+
+- Start with the [CLI reference](CLI) for one-shot commands.
+- Start with the [interactive console guide](CONSOLE) for the prompt-toolkit
+  and Rich REPL.
 
 All user-selected files are governed by the shared
 [bounded file-ingress policy](FILE_INGRESS), including byte and record
 budgets, race detection, output alias rejection, and transactional publication.
+
+**Planned (v0.5.0):** The offline Electron desktop shell on macOS, Windows, and
+Ubuntu introduces Home, Diagnostics, Settings, and capability onboarding. It
+uses a private control-only sidecar and excludes genealogy, files, jobs, chat,
+providers, cloud accounts, and updater surfaces. See the
+[desktop shell guide](DESKTOP_SHELL) and
+[desktop verification guide](DESKTOP_VERIFICATION).
+
+## How-to guides
+
+Task-oriented guidance for common goals:
+
+- [Interactive console guide](CONSOLE) — start and use the REPL
+- [Provider guide](PROVIDERS) — configure provider none or a cloud provider
+- [Encrypted backup and recovery](ENCRYPTED_BACKUPS) — create and restore backups
+- [First-run storage diagnostics](SETUP_DIAGNOSTICS) — troubleshoot setup
+- [Release runbook](RELEASING) — prepare and publish a release
+
+## Reference
+
+Factual, accurate information to look up:
+
+- [CLI reference](CLI) — commands, options, and exit codes
+- [GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY)
+- [Versioning and compatibility](VERSIONING)
+- [Bounded file ingress](FILE_INGRESS)
+- [Built-in module authoring](MODULE_AUTHORING)
+- [Continuous integration](CI)
+- [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
+- [Command executor](COMMAND_EXECUTOR)
+- [Local LLM benchmarks](LOCAL_LLM_BENCHMARKS)
+- [Local-first retrieval evaluation](LOCAL_RETRIEVAL_EVALUATION)
+
+## Explanation
+
+Concepts, rationale, and design context:
+
+- [Privacy and consent](PRIVACY_AND_CONSENT) — local-first boundaries and consent model
+- [REPL architecture](REPL_ARCHITECTURE) — internal session and dispatch design
+- [Application contracts](APPLICATION_CONTRACTS) — service DTOs and ports
+- [Data-flow threat model and control matrix](THREAT_MODEL)
+- [Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop)
+- [Provider framework evaluation ADR](ADR-0024-provider-framework-evaluation)
+
+## Maintainer and publishing guides
+
+- [Wiki synchronization](WIKI_SYNC) — reproduce the publishing step locally
+- [Wiki operations and recovery](WIKI_OPERATIONS) — dispatch, verify, rollback
+- [Security response checklist](SECURITY_RESPONSE)
+- [Documentation authoring guide](DOCS_AUTHORING) — Diátaxis map and authoring rules
 
 ## Documentation links
 
@@ -40,15 +83,3 @@ synchronization rewrites the same local targets to extensionless Wiki page
 links. The canonical source remains unchanged.
 
 Use the sidebar to navigate the complete published documentation set.
-
-The bounded 0.5.0 shell and accepted later-roadmap desktop direction, process
-boundaries, target MVP scope, and secure development gates are defined in the
-[Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop). Its
-OWASP Top 10:2025 and NIST SP 800-218 control evidence is maintained in the
-[threat model](THREAT_MODEL), and the implemented control lifecycle is in
-[Packaged desktop sidecar](DESKTOP_SIDECAR).
-
-Maintainers can reproduce the deterministic publishing step locally with the
-[wiki synchronization guide](WIKI_SYNC). The
-[Wiki operations and recovery runbook](WIKI_OPERATIONS) covers dispatch,
-verification, troubleshooting, rollback, and reinitialization.
