@@ -34,7 +34,7 @@ launch and delivers it through bounded private stdin, not arguments,
 environment, files, or renderer-visible state. The sidecar binds an ephemeral
 IPv4 loopback port and emits token-free readiness metadata; Electron verifies
 the paired build and a token-derived health proof before opening the packaged
-window. See [Packaged desktop sidecar](../DESKTOP_SIDECAR) for lifecycle,
+window. See [Packaged desktop sidecar](DESKTOP_SIDECAR) for lifecycle,
 diagnostics, native targets, and remaining release gates.
 
 ## Deterministic OpenAPI
