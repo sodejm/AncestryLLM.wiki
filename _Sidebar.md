@@ -6,11 +6,12 @@
 
 ### Tutorials
 
-No tutorial has been published yet. Start with the CLI reference or interactive
-console guide while the documented learning path is prepared.
+- [Merge fictional GEDCOM records offline](offline-gedcom-merge)
 
 ### How-to guides
 
+- [Run an offline GEDCOM merge](run-an-offline-gedcom-merge)
+- [Explore commands in the interactive console](explore-the-interactive-console)
 - [Interactive console guide](CONSOLE)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
 - [First-run storage diagnostics](SETUP_DIAGNOSTICS)
