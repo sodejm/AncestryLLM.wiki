@@ -44,6 +44,7 @@
 - [Wiki synchronization](WIKI_SYNC)
 - [Wiki operations and recovery](WIKI_OPERATIONS)
 - [Security response checklist](SECURITY_RESPONSE)
+- [Verified uv bootstrap](verified-uv-bootstrap)
 - [Documentation authoring guide](DOCS_AUTHORING)
 - [Release notes (planned v0.6)](0.6.0)
 - [Desktop verification (released bounded shell and later changes)](DESKTOP_VERIFICATION)

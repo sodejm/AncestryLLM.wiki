@@ -94,6 +94,7 @@ Concepts, rationale, and design context:
 - [Wiki synchronization](WIKI_SYNC) — reproduce the publishing step locally
 - [Wiki operations and recovery](WIKI_OPERATIONS) — dispatch, verify, rollback
 - [Security response checklist](SECURITY_RESPONSE)
+- [Verified uv bootstrap](verified-uv-bootstrap) — executable trust policy, receipts, and reviewed updates
 - [Documentation authoring guide](DOCS_AUTHORING) — Diátaxis map and authoring rules
 - [Release notes (planned v0.6)](0.6.0) — release preparation, not a current release
 - [Desktop verification (released bounded shell and later changes)](DESKTOP_VERIFICATION) — exact-head verification, not release approval
