@@ -25,6 +25,7 @@
 - [Versioning and compatibility](VERSIONING)
 - [Bounded file ingress](FILE_INGRESS)
 - [Continuous integration](CI)
+- [Dependency maintenance](DEPENDENCY_MAINTENANCE)
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING)
