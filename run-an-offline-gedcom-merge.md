@@ -39,7 +39,7 @@ Success creates both of these nonempty files:
 
 Review both locally before relying on them. The merge is loss-minimal for the
 supported GEDCOM 5.5.5 workflow; consult [GEDCOM compatibility and release
-checks](../GEDCOM_COMPATIBILITY.md) for the precise format boundaries rather
+checks](GEDCOM_COMPATIBILITY) for the precise format boundaries rather
 than assuming vendor-specific data has no limitations.
 
 ## Recover safely from an error

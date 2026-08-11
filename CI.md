@@ -67,7 +67,7 @@ replaces it with `lint` and `typecheck` before static checks; the separate
 security-evidence job installs `security`. This prevents a successful gate from
 depending on packages left behind by another profile. The exact profiles and
 maintenance procedure are documented in [Dependency
-maintenance](DEPENDENCY_MAINTENANCE.md).
+maintenance](DEPENDENCY_MAINTENANCE).
 
 The Python 3.12 quality job keeps `make typecheck` as the blocking strict-mypy
 gate. A separate `make typecheck-ty` step runs exact `ty 0.0.69` over

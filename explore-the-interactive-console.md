@@ -37,7 +37,7 @@ when it has no active jobs.
 
 The REPL and one-shot CLI use the same command specifications and application
 services. When you are ready to perform the fictional offline task, use [run
-an offline GEDCOM merge](run-an-offline-gedcom-merge.md); it names every input,
+an offline GEDCOM merge](run-an-offline-gedcom-merge); it names every input,
 output, and `provider=none` explicitly.
 
 ## Recovery and safe exit

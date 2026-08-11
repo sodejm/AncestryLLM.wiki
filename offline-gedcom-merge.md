@@ -78,7 +78,7 @@ quality report should appear for rejected input.
 
 Open the two reported paths with a local text editor. Their fixtures exercise
 the supported GEDCOM 5.5.5 workflow; see [GEDCOM compatibility and release
-checks](../GEDCOM_COMPATIBILITY.md) for compatibility limits and release
+checks](GEDCOM_COMPATIBILITY) for compatibility limits and release
 evidence.
 
 ## Recovery and cleanup
