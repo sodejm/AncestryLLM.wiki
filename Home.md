@@ -74,6 +74,7 @@ Factual, accurate information to look up:
 - [Bounded file ingress](FILE_INGRESS)
 - [Continuous integration](CI)
 - [ty advisory evaluation](TY_ADVISORY_EVALUATION) — 0.6 checker evidence and cutover disposition
+- [Ruff rule-expansion evaluation](RUFF_EXPANSION_EVALUATION) — reviewed 0.6 static-analysis batches and regression evidence
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING) — constraints, registration, and tests
