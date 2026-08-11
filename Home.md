@@ -75,6 +75,7 @@ Factual, accurate information to look up:
 - [Continuous integration](CI)
 - [ty advisory evaluation](TY_ADVISORY_EVALUATION) — 0.6 checker evidence and cutover disposition
 - [Ruff rule-expansion evaluation](RUFF_EXPANSION_EVALUATION) — reviewed 0.6 static-analysis batches and regression evidence
+- [uv_build evaluation](UV_BUILD_EVALUATION) — reproducible backend comparison and fail-closed adoption disposition
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING) — constraints, registration, and tests

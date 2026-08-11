@@ -28,6 +28,7 @@
 - [Dependency maintenance](DEPENDENCY_MAINTENANCE)
 - [ty advisory evaluation](TY_ADVISORY_EVALUATION)
 - [Ruff rule-expansion evaluation](RUFF_EXPANSION_EVALUATION)
+- [uv_build evaluation](UV_BUILD_EVALUATION)
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING)
