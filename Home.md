@@ -73,6 +73,7 @@ Factual, accurate information to look up:
 - [Versioning and compatibility](VERSIONING)
 - [Bounded file ingress](FILE_INGRESS)
 - [Continuous integration](CI)
+- [ty advisory evaluation](TY_ADVISORY_EVALUATION) — 0.6 checker evidence and cutover disposition
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING) — constraints, registration, and tests

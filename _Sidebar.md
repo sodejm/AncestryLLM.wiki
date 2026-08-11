@@ -26,6 +26,7 @@
 - [Bounded file ingress](FILE_INGRESS)
 - [Continuous integration](CI)
 - [Dependency maintenance](DEPENDENCY_MAINTENANCE)
+- [ty advisory evaluation](TY_ADVISORY_EVALUATION)
 - [Architecture ownership and dependency contracts](ARCHITECTURE_CONTRACTS)
 - [Command executor](COMMAND_EXECUTOR)
 - [Built-in module authoring](MODULE_AUTHORING)
