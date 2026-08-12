@@ -35,6 +35,17 @@ The research workspace is curated supporting data, not the authoritative family
 tree. Store provenance and RootsMagic/GEDCOM identifiers so claims can be traced
 without copying an entire tree into the workspace.
 
+RootsMagic inputs remain immutable sources, and GEDCOM import and export retain
+the project's loss-minimal behavior. Encrypted backups provide the recovery
+boundary without turning a copied tree into a new authority. For the exact
+operational and format contracts, see the
+[provider reference](PROVIDERS),
+[GEDCOM compatibility reference](GEDCOM_COMPATIBILITY),
+[encrypted-backup guide](ENCRYPTED_BACKUPS), and
+[data-flow threat model](THREAT_MODEL). Those pages own lookup details,
+procedures, compatibility guarantees, and security controls; this page explains
+why the boundaries exist.
+
 ## Desktop privacy boundary
 
 The accepted desktop design is
