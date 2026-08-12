@@ -204,7 +204,7 @@ accounts, updater behavior, and background release channels.
    private credential only the purpose named here, rotate it outside the
    workflow, and never put its decoded value in an artifact or repository file.
    Follow the repeatable macOS setup and verification procedure in
-   [`DEPLOYMENT.md`](DEPLOYMENT.md#reconfigure-desktop-signing-from-macos);
+   [`DEPLOYMENT.md`](DEPLOYMENT#reconfigure-desktop-signing-from-macos);
    do not construct ad hoc upload commands containing private values.
 6. Confirm the repository can use GitHub's hosted `windows-11-arm` runner.
    Desktop verification asserts Windows 11 and an ARM64 host before using

@@ -1,0 +1,8 @@
+{
+  "assets": [
+    "api/openapi-v1.json",
+    "release-evidence/issue-363-macos-arm64-container-supervisor.json",
+    "release-evidence/uv-build-evaluation-v1.json"
+  ],
+  "version": 1
+}

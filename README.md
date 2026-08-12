@@ -50,7 +50,7 @@ non-success receipts, local paths, or identity drift fail evidence generation.
 
 ## Native control-foundation records
 
-[`issue-363-macos-arm64-container-supervisor.json`](issue-363-macos-arm64-container-supervisor.json)
+[`issue-363-macos-arm64-container-supervisor.json`](release-evidence/issue-363-macos-arm64-container-supervisor.json)
 is a sanitized, schema-v1 engineering record for the isolated native macOS
 arm64 Docker-control exercise. It binds the tested platform, engine and Compose
 identities, image digest, lifecycle operations, ambient-context preservation,
@@ -66,7 +66,7 @@ evidence must not interpret this file as satisfying those remaining gates.
 ## Tooling evaluation records
 
 Checked tooling evaluations such as
-[`uv-build-evaluation-v1.json`](uv-build-evaluation-v1.json) are reproducible
+[`uv-build-evaluation-v1.json`](release-evidence/uv-build-evaluation-v1.json) are reproducible
 engineering decision records, not release-gate results. The uv_build report
 binds exact backend versions, source commit and epoch, artifact hashes,
 comparison results, accepted archive-only normalizations, stable failure codes,
