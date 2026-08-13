@@ -41,7 +41,7 @@
 
 - [Privacy and consent](PRIVACY_AND_CONSENT)
 - [REPL architecture](REPL_ARCHITECTURE)
-- [Desktop shell (released bounded v0.5.0 plus marked Unreleased source)](DESKTOP_SHELL)
+- [Desktop shell (released bounded v0.5.0 plus marked Unreleased source)](DESKTOP_SHELL) — Tasks and transient-chat source boundaries
 
 ### Supporting records and publishing
 
