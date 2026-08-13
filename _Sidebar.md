@@ -41,7 +41,7 @@
 
 - [Privacy and consent](PRIVACY_AND_CONSENT)
 - [REPL architecture](REPL_ARCHITECTURE)
-- [Desktop shell (released bounded v0.5.0 control surface)](DESKTOP_SHELL)
+- [Desktop shell (released bounded v0.5.0 plus marked Unreleased source)](DESKTOP_SHELL)
 
 ### Supporting records and publishing
 
