@@ -6,12 +6,18 @@
 
 ### Tutorials
 
+- [Desktop first run](desktop-first-run)
 - [Merge fictional GEDCOM records offline](offline-gedcom-merge)
 
 ### How-to guides
 
 - [Run an offline GEDCOM merge](run-an-offline-gedcom-merge)
 - [Explore commands in the interactive console](explore-the-interactive-console)
+- [Recover with desktop diagnostics](desktop-diagnostics)
+- [Grant desktop file access](desktop-file-access)
+- [Configure a desktop provider and consent](desktop-provider-consent)
+- [Monitor and cancel desktop tasks](desktop-tasks)
+- [Use transient desktop chat](desktop-chat)
 - [Interactive console guide](CONSOLE)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
 - [First-run storage diagnostics](SETUP_DIAGNOSTICS)
@@ -19,6 +25,7 @@
 
 ### Reference
 
+- [Desktop reference](DESKTOP)
 - [CLI reference](CLI)
 - [Provider guide](PROVIDERS)
 - [GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY)
