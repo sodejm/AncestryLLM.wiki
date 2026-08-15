@@ -48,7 +48,7 @@
 
 - [Privacy and consent](PRIVACY_AND_CONSENT)
 - [REPL architecture](REPL_ARCHITECTURE)
-- [Desktop shell (released bounded v0.5.0 plus marked Unreleased source)](DESKTOP_SHELL) — Tasks and transient-chat source boundaries
+- [Desktop shell (released bounded v0.6.0 plus marked source-level gates)](DESKTOP_SHELL) — Tasks and transient-chat source boundaries
 
 ### Supporting records and publishing
 
@@ -57,7 +57,7 @@
 - [Security response checklist](SECURITY_RESPONSE)
 - [Verified uv bootstrap](verified-uv-bootstrap)
 - [Documentation authoring guide](DOCS_AUTHORING)
-- [Release notes (planned v0.6)](0.6.0)
+- [Release notes for v0.6.0](0.6.0)
 - [Desktop verification (released bounded shell and later changes)](DESKTOP_VERIFICATION)
 - [Desktop deployment (released bounded shell publication)](DEPLOYMENT)
 - [Release evidence index](README)
