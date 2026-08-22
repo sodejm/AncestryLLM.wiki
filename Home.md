@@ -105,6 +105,8 @@ Factual, accurate information to look up:
 
 - [Desktop reference](DESKTOP) — routes, states, stable codes,
   platform behavior, accessibility, and recovery
+- [Desktop diagnostics contract](DESKTOP_DIAGNOSTICS) — local
+  schema, event catalog, retention, privacy, and support boundaries
 - [CLI reference](CLI) — commands, options, and exit codes
 - [Provider guide](PROVIDERS) — provider policy, profiles, and capabilities
 - [GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY)

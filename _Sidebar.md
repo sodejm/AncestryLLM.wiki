@@ -26,6 +26,7 @@
 ### Reference
 
 - [Desktop reference](DESKTOP)
+- [Desktop diagnostics contract](DESKTOP_DIAGNOSTICS)
 - [CLI reference](CLI)
 - [Provider guide](PROVIDERS)
 - [GEDCOM compatibility and release checks](GEDCOM_COMPATIBILITY)
