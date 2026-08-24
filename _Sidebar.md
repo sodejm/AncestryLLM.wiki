@@ -62,6 +62,7 @@
 - [Desktop verification (released bounded shell and later changes)](DESKTOP_VERIFICATION)
 - [Desktop deployment (released bounded shell publication)](DEPLOYMENT)
 - [Release evidence index](README)
+- [v0.7.0 test-suite audit](issue-453-test-suite-audit)
 
 ### Architecture and decisions
 
