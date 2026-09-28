@@ -62,10 +62,12 @@
 - [Desktop verification (released bounded shell and later changes)](DESKTOP_VERIFICATION)
 - [Desktop deployment (released bounded shell publication)](DEPLOYMENT)
 - [Release evidence index](README)
+- [CORE-42 extraction benchmark and dependency report](issue-170-core-extraction-benchmark-and-dependency-report)
 - [v0.7.0 test-suite audit](issue-453-test-suite-audit)
 
 ### Architecture and decisions
 
+- [GEDCOM and RootsMagic extraction decision ADR](ADR-0027-core-package-extraction-decision)
 - [Local-first container and advanced remote deployment ADR](ADR-0026-local-first-container-remote-deployment)
 - [Electron and FastAPI desktop ADR](ADR-0025-electron-fastapi-desktop)
 - [Provider framework evaluation ADR](ADR-0024-provider-framework-evaluation)

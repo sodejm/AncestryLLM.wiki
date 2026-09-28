@@ -3,6 +3,7 @@
     "api/openapi-v1.json",
     "assets/screenshots/electron/degraded-diagnostics.png",
     "assets/screenshots/electron/ready-home.png",
+    "release-evidence/issue-170-core-extraction-capture-macos.json",
     "release-evidence/issue-363-macos-arm64-container-supervisor.json",
     "release-evidence/uv-build-evaluation-v1.json"
   ],
