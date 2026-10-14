@@ -14,14 +14,19 @@
 - [Run an offline GEDCOM merge](run-an-offline-gedcom-merge)
 - [Explore commands in the interactive console](explore-the-interactive-console)
 - [Recover with desktop diagnostics](desktop-diagnostics)
-- [Grant desktop file access](desktop-file-access)
-- [Configure a desktop provider and consent](desktop-provider-consent)
-- [Monitor and cancel desktop tasks](desktop-tasks)
-- [Use transient desktop chat](desktop-chat)
 - [Interactive console guide](CONSOLE)
 - [Encrypted backup and recovery](ENCRYPTED_BACKUPS)
 - [First-run storage diagnostics](SETUP_DIAGNOSTICS)
 - [Release runbook](RELEASING)
+
+### Desktop source-level guides
+
+Gated source adapters; outside the supported 0.6.0 installer claim.
+
+- [Grant desktop file access](desktop-file-access)
+- [Configure a desktop provider and consent](desktop-provider-consent)
+- [Monitor and cancel desktop tasks](desktop-tasks)
+- [Use transient desktop chat](desktop-chat)
 
 ### Reference
 
